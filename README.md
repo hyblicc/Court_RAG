@@ -29,8 +29,7 @@
    # 提取文本
    python ingest.py
 
-   # 抽取字段（若要使用 OpenAI，请设置 OPENAI_API_KEY 环境变量）
-   export OPENAI_API_KEY=your_key_here
+   # 抽取字段
    python extract_fields.py
 
    # embedding 并建立 FAISS 索引
@@ -45,10 +44,5 @@
 - embed_and_index.py: 使用 sentence-transformers 对关键字段做 embedding 并用 FAISS 建立索引，metadata 存 SQLite
 - query.py: 根据上诉请求和一审查明事实做加权 embedding 检索并返回相关判例
 
-安全与合规
-- 若不允许外发数据，请不要启用 OpenAI API；改用本地 embedding 模型与本地 LLM
-- 索引文件与 metadata 为敏感数据，请限制访问权限并启用磁盘加密
 
-下一步建议
-- 若需要，我可以把字段抽取的 LLM 部分改为本地模型示例（transformers/ONNX）或把项目打包成 Docker 镜像并给出 CI/CD 配置。
 

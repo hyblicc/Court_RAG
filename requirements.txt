@@ -8,6 +8,6 @@ python-magic
 docx2txt
 openai
 numpy
-sqlite3
+
 
 # If you run into building faiss issues, consider using a prebuilt wheel or use a vector DB (milvus/weaviate) instead.
