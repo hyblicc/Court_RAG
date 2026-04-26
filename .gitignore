@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/faiss/
+data/raw_json/
+data/records/
+*.pyc
+.env
